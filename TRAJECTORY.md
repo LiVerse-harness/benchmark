@@ -14,6 +14,7 @@
 | 2026-12-27 | [Full-force axes started: latency wiring, cohort/dogfooding, exact-main wired callers](trajectory/2026-12-27-platforms-axes.md) | In progress; no new measured result yet — each measured result will be published here, win or lose |
 | 2026-12-27 | [Platforms received-verification (9 platforms checked live)](trajectory/2026-12-27-platforms-verify.md) | 3 YES public, 2 PARTIAL authenticated (Harbor, Runta), 4 NO; no verified LiVerse score anywhere yet |
 | 2026-12-27 | Axes A-C early measured state | A: saving 0s, drill preflight not ready (6 blockers), no ABBA fired. B: cohort 7/10 verified, dogfooding acceptance still open. C: no wired_live claim yet. Verdict NOT_SURPASS/NOT_READY. |
+| 2026-12-27 | [Axis E score path: LICENSE, installable adapter, re-pinned CLI, Harbor/SWE prep, quotes](trajectory/2026-12-27-axisE-score-path.md) | Authenticated pinned tarball verified (sha256 d83ddb73…); smoke oracle 3/3; still no platform score |
 | next | Sealed drill n120 -> both estimators -> re-blind | pending |
 | only if READY | ABBA n>=80, freeze TTL60 | verdict published win or lose |
 

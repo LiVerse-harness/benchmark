@@ -1,0 +1,12 @@
+# FrontierHarness Arena Lite (25x4) single-model row. Submit via Runta when capacity opens.
+agent: liverse
+custom_agent: "liverse_bench.harbor_agent:LiVerseAgent"
+model: claude-sonnet        # exactly ONE fixed Arena model per row; change per row, never combine
+dataset: frontierharness-arena-lite
+attempts: 4
+timeout_sec: 1800
+env:
+  LIVERSE_INSTALL_CMD: "<pinned LiVerse install, supplied by runner>"
+  LIVERSE_CLI_CMD: "<LiVerse CLI template {task} {workspace} {model}>"
+  LIVERSE_PROVIDER_KEY: "<vault-injected, never committed>"
+publish: "every result incl. losing -> LiVerse-harness/benchmark trajectory"

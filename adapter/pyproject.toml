@@ -1,0 +1,12 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="liverse-bench"
+version="0.1.0"
+description="LiVerse benchmark adapter: Harbor CustomAgent + patch CLI. Fail-closed, no fake scores."
+requires-python=">=3.10"
+[project.scripts]
+liverse-bench="liverse_bench.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]

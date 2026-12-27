@@ -12,6 +12,7 @@
 | 2026-12-27 | Runta / FrontierHarness Arena onboarding submitted | Workspace queued (HIGH DEMAND capacity); no evaluation created, no score |
 | 2026-12-27 | [best-of-Agent-Harnesses listing requested (issue #223)](https://github.com/RyanAlberts/best-of-Agent-Harnesses/issues/223) | Open, awaiting maintainer review; declared NOT_READY/NOT_SURPASS in the request |
 | 2026-12-27 | [Full-force axes started: latency wiring, cohort/dogfooding, exact-main wired callers](trajectory/2026-12-27-platforms-axes.md) | In progress; no new measured result yet — each measured result will be published here, win or lose |
+| 2026-12-27 | [Platforms received-verification (9 platforms checked live)](trajectory/2026-12-27-platforms-verify.md) | 3 YES public, 2 PARTIAL authenticated (Harbor, Runta), 4 NO; no verified LiVerse score anywhere yet |
 | next | Sealed drill n120 -> both estimators -> re-blind | pending |
 | only if READY | ABBA n>=80, freeze TTL60 | verdict published win or lose |
 

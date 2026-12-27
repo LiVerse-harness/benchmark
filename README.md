@@ -2,7 +2,19 @@
 
 Real benchmark, public from the start, including losing results.
 
-**Current verdict (2026-12-27): NOT_SURPASS / NOT_READY.** ABBA20: p50 +20.25s, p90 +47.145s, trust 14.41%, lost 17/20. Measured latency saving 0s.
+<!-- trajectory:start -->
+**Current verdict: NOT_SURPASS / NOT_READY.** ABBA20: p50 +20.25s, p90 +47.145s, trust 14.41%, lost 17/20. Measured latency saving 0s.
+
+Latest trajectory:
+
+- 2026-12-27 — Pinned-CLI install + mission-seed wrapper + slice ladders: Unauthenticated install fail-closed; seed not yet run on pin; no platform score
+- 2026-12-27 — Harbor Hub organization `liverse` created; hello-world sample job run: Mean reward 1.00, 0 errors — infrastructure smoke only, NOT a LiVerse score
+- 2026-12-27 — Runta / FrontierHarness Arena onboarding submitted: Workspace queued (HIGH DEMAND capacity); no evaluation created, no score
+- 2026-12-27 — best-of-Agent-Harnesses listing requested (issue #223): Open, awaiting maintainer review; declared NOT_READY/NOT_SURPASS in the request
+- 2026-12-27 — Full-force axes started: latency wiring, cohort/dogfooding, exact-main wired callers: In progress; no new measured result yet — each measured result will be published here, win or lose
+
+Full trajectory: [TRAJECTORY.md](TRAJECTORY.md)
+<!-- trajectory:end -->
 
 - [Dashboard](https://liverse-harness.github.io/benchmark/)
 - [Preregistration](PREREGISTRATION.md)

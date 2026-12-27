@@ -16,7 +16,7 @@
 | 2026-12-27 | Axes A-C early measured state | A: saving 0s, drill preflight not ready (6 blockers), no ABBA fired. B: cohort 7/10 verified, dogfooding acceptance still open. C: no wired_live claim yet. Verdict NOT_SURPASS/NOT_READY. |
 | 2026-12-27 | [Axis E score path: LICENSE, installable adapter, re-pinned CLI, Harbor/SWE prep, quotes](trajectory/2026-12-27-axisE-score-path.md) | Authenticated pinned tarball verified (sha256 d83ddb73…); smoke oracle 3/3; still no platform score |
 | 2026-12-27 21:57+07 | [Overnight run started, deadline 2026-12-28 08:00+07](trajectory/2026-12-27-overnight-2157.md) | Sol A/B 3.9x/58% fewer tokens, PR765 cfa762ef + PR769 bf1c6f58 merged, cohort 7/10, Tripo 30/30 exported wired_live=0, platforms 3 YES/2 PARTIAL/4 NO; still NOT_SURPASS/NOT_READY |
-| 2026-12-27 23:37+07 | [Latency-bind: PR #764 89c5519c + #774 652d8690 + #770 a388d3ac merged (flag OFF, saving_s=0); exact-main CI 52138521735 in progress; #772 draft dirty, CI 52122465303 failure; latency flags OFF/OFF deadline 2027-01-10; drill not fired](trajectory/2026-12-27-latency-bind-2337.md) | Still NOT_SURPASS/NOT_READY; measured saving 0s; merge != wired_live |
+| 2026-12-27 23:37+07 | [Latency-bind: PR #764 89c5519c + #774 652d8690 + #770 a388d3ac merged (flag OFF, saving_s=0); exact-main CI 52138521735 in progress; #772 rebased head b295a4db ahead1/behind0, CI 52138937648 pending; latency flags OFF/OFF deadline 2027-01-10; drill not fired](trajectory/2026-12-27-latency-bind-2337.md) | Still NOT_SURPASS/NOT_READY; measured saving 0s; merge != wired_live |
 | next | Sealed drill n120 -> both estimators -> re-blind | pending |
 | only if READY | ABBA n>=80, freeze TTL60 | verdict published win or lose |
 

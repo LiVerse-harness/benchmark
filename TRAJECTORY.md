@@ -1,0 +1,18 @@
+# Trajectory — LiVerse vs Antigravity (public, win or lose)
+
+**Current verdict: NOT_SURPASS / NOT_READY.** Baseline ABBA20 (2026-12-24): p50 +20.25s, p90 +47.145s, trust 14.41%, win/loss 3 / 17, measured saving 0s. No surpass claim until the preregistered verdict passes (READY gate, then ABBA n>=80; see PREREGISTRATION.md).
+
+| Date | Event | Result |
+| --- | --- | --- |
+| 2026-12-24 | ABBA20 baseline vs Antigravity | NOT_SURPASS p50 +20.25s / p90 +47.145s, trust 14.41%, lost 17/20 |
+| 2026-12-27 | Public preregistration + dashboard published | NOT_READY, measured saving 0s, no ABBA n>=80 fired |
+| 2026-12-27 | [Benchmark adapter (Harbor CustomAgent, Arena/Terminal/SWE configs)](trajectory/2026-12-27-adapter.md) | Terminal smoke oracle 3/3, noop/hostile 0/3; LiVerse row NOT_CONFIGURED fail-closed, no platform score |
+| 2026-12-27 | [Pinned-CLI install + mission-seed wrapper + slice ladders](trajectory/2026-12-27-pinned-cli.md) | Unauthenticated install fail-closed; seed not yet run on pin; no platform score |
+| 2026-12-27 | Harbor Hub organization `liverse` created; hello-world sample job run | Mean reward 1.00, 0 errors — infrastructure smoke only, NOT a LiVerse score |
+| 2026-12-27 | Runta / FrontierHarness Arena onboarding submitted | Workspace queued (HIGH DEMAND capacity); no evaluation created, no score |
+| 2026-12-27 | [best-of-Agent-Harnesses listing requested (issue #223)](https://github.com/RyanAlberts/best-of-Agent-Harnesses/issues/223) | Open, awaiting maintainer review; declared NOT_READY/NOT_SURPASS in the request |
+| 2026-12-27 | [Full-force axes started: latency wiring, cohort/dogfooding, exact-main wired callers](trajectory/2026-12-27-platforms-axes.md) | In progress; no new measured result yet — each measured result will be published here, win or lose |
+| next | Sealed drill n120 -> both estimators -> re-blind | pending |
+| only if READY | ABBA n>=80, freeze TTL60 | verdict published win or lose |
+
+Every measured result is published here as it lands, including losing ones. Infrastructure smokes are labelled as such and are never presented as a LiVerse score.

@@ -21,3 +21,31 @@ Full trajectory: [TRAJECTORY.md](TRAJECTORY.md)
 - [Raw ABBA20 diffs](abba20-diffs.json)
 
 Every result is published, win or lose, so the trajectory to surpassing Antigravity is visible to everyone.
+
+## Installable adapter (fail-closed, no fake scores)
+
+```bash
+pip install ./adapter          # provides liverse-bench
+liverse-bench smoke            # oracle 3/3, noop/hostile 0/3; LiVerse NOT_CONFIGURED
+liverse-bench arena-config     # single-model Arena row config
+liverse-bench patch --instance <id> --repo <checkout> --task "<problem statement>"
+liverse-bench validate-preds preds.jsonl
+```
+
+Without a real pinned LiVerse CLI (`LIVERSE_INSTALL_CMD` / `LIVERSE_CLI_CMD`,
+see `install/`) and a vault provider key (`LIVERSE_PROVIDER_KEY`, env only,
+never committed) every LiVerse row is NOT_CONFIGURED and exits non-zero.
+Smoke results prove the runner only and are never a LiVerse score.
+
+## Platform status (2026-12-27)
+
+| Platform | Status |
+|---|---|
+| This dashboard/repo | Live, NOT_SURPASS declared |
+| Harbor Hub org `liverse` | Oracle hello-world smoke only; real job prepared in `harbor/`, not run |
+| Runta / FrontierHarness Arena | Onboarding queued (HIGH DEMAND), team size fix pending; no evaluation, no score |
+| Terminal-Bench 4.1 | No submission; S1 1x1 job prepared |
+| SWE-bench Live | No submission; preds path in `swe-live/` |
+| best-of-Agent-Harnesses | Listing requested (issue #223), awaiting review |
+
+Exact quotes before any paid step: [QUOTES.md](QUOTES.md). Licence: Apache-2.0.

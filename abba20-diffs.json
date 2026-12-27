@@ -1,0 +1,7 @@
+{
+  "schema": "abba20-baseline-diffs/v1",
+  "provenance": "RECOVERED from disk, not reconstructed: inlined array labelled ABBA20 paired deltas (s/task) in latency-gate.test.ts:57 and latency-tsport.test.ts:289, identical in 4 trees / 8 copies (see ABBA20-RECOVERY.md). Extracted programmatically; literal spellings preserved.",
+  "unit": "seconds, paired diff LiVerse - Antigravity per task",
+  "sha256OfJsonStringifyDiffs": "aff45840dc583af6fe7dc0b99051af6eca3384e62897854fffa25ab09fb591e9",
+  "diffs": [26.700000000000003, 28.85, 47.0, 20.299999999999997, 20.7, 7.549999999999997, 23.7, 48.45, 21.049999999999997, 13.799999999999997, 20.2, 3.799999999999997, 0.6500000000000057, -11.900000000000006, -66.19999999999999, 11.75, -1.0499999999999972, 126.3, 15.649999999999999, 21.950000000000003]
+}

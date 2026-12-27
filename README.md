@@ -13,6 +13,8 @@ Latest trajectory:
 - 2026-12-27 — Platforms received-verification (9 platforms checked live): 3 YES public, 2 PARTIAL authenticated (Harbor, Runta), 4 NO; no verified LiVerse score anywhere yet
 - 2026-12-27 — Axes A-C early measured state: A: saving 0s, drill preflight not ready (6 blockers), no ABBA fired. B: cohort 7/10 verified, dogfooding acceptance still open. C: no wired_live claim yet. Verdict NOT_SURPASS/NOT_READY.
 
+- 2026-12-27 21:57+07 — [Overnight run started](trajectory/2026-12-27-overnight-2157.md): still NOT_SURPASS/NOT_READY, saving 0s, no platform score; results published as they land
+
 Full trajectory: [TRAJECTORY.md](TRAJECTORY.md)
 <!-- trajectory:end -->
 

@@ -7,6 +7,8 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-28 01:40+07 — [Latency-bind wiring merged: PR #775 merge 3110ce73 (flag OFF, saving_s=0), exact-head CI 52148625057 success 16/16, blind PASS; PR #772 merged 4a90db1f; exact-main CI 52153745829 pending; axis B drill prep tests 10/10, preflight exit 3 (6 blockers), drill n120 not fired](trajectory/2026-12-28-latency-bind-wiring-merged.md): still NOT_SURPASS/NOT_READY, measured saving 0s
+
 - 2026-12-27 23:37+07 — [Latency-bind: PR #764/#774/#770 merged to main a388d3ac (flag OFF, saving_s=0), exact-main CI 52138521735 in progress, PR #772 rebased onto a388d3ac (head b295a4db, CI 52138937648 pending), drill not fired](trajectory/2026-12-27-latency-bind-2337.md): still NOT_SURPASS/NOT_READY, measured saving 0s
 - 2026-12-27 — Runta / FrontierHarness Arena onboarding submitted: Workspace queued (HIGH DEMAND capacity); no evaluation created, no score
 - 2026-12-27 — best-of-Agent-Harnesses listing requested (issue #223): Open, awaiting maintainer review; declared NOT_READY/NOT_SURPASS in the request

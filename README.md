@@ -7,6 +7,15 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 04:24+07 — Guild PR #794 merged `d3d25c2e…` at 04:19+07
+  after exact-head CI 16/16 (attempt 2); flag `LIVERSE_GUILD_ARENA`
+  OFF/OFF on main, Tripo gate CLOSED 0/30, LINE untouched. Sealed
+  LAB drill PASS: OFF 404, ON procedural count=30 scene enabled,
+  GLB 403, real-clock FPS 60–62 (p95 16.70ms), tripo without ack
+  BLOCKED, OFF again 404. Enabling the flag is a separate decision,
+  not done. Still NOT_SURPASS/NOT_READY, measured saving 0s,
+  revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 04:19+07 — PR #800 merged `c26dbeb8…` at 03:50+07 after
   exact-head CI 16/16; sealed LAB deploy drill PASS (pid 55322,
   verdict-schema sha256 `bc8045c4…` matching main, healthz ok).

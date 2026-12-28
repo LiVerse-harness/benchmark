@@ -7,6 +7,21 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 05:22+07 — LF-MEM PR #803 sealed LAB drill PASS
+  at ~05:10+07: hash gate ok, targeted 6/6, functional PASS,
+  LAB healthz ok, resume gen1 succeeded, L1 PASS by GEMINI,
+  sealed=1 verified 1/1, post-seal phase0 6/6 and L0 exit 0.
+  No fallback receipt was found, so no claim that the fallback
+  fired in the real audit; B acceptance remains pending.
+  Judge calibration J1/J3 completed 12/12 each with audit
+  COMPLETE_HEALTHY; original thresholds PASS all three seats,
+  but the supplementary MAE/at-least-11-of-12 threshold FAILs
+  at J1 and J3, so G07 stays OPEN. Trigger check 05:20–05:21:
+  G6 OPEN, PR #797 CI pending and not merged, exact-main CI
+  for 5dd50454 pending, no new merge, flags OFF. Still
+  NOT_SURPASS/NOT_READY, saving 0s, revenue $0, no ABBA fired,
+  no platform score.
+
 - 2026-12-29 05:05+07 — LF-MEM PR #803 merged `5dd50454…` at
   05:01+07 after exact-head CI run 52373473550 success 16/16
   (schema-less retry after json_schema HTTP 400; 3 files

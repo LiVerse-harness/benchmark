@@ -7,6 +7,18 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 06:26+07 — PR #797 exact-head CI run 52391669895
+  on `ea1279d2…` terminal completed/failure at 06:13:34+07
+  (15 success, coverage failure, 16 jobs). PR #797 still
+  open/draft, not merged, latency flag OFF; head moved to
+  `22d389f9…`, new CI run 52407134966 pending since
+  06:19:28+07. Trigger check 06:24–06:25: LiVerse main still
+  `faa95089…`, no merge after #793, G6 OPEN with 4 checkboxes
+  empty, exact-main CI for `5dd50454…` queued 15/16 and for
+  `faa95089…` pending, no G07/G08 decision, no new sealed
+  drill, Guild/latency flags OFF. Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 05:40+07 — Wire slice 2 PR #793 merged
   `faa95089…` at 05:35+07 after exact-head CI run 52386999731
   success 16/16 (CAND-3497..3499 compaction gate behind

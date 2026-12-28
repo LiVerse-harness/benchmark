@@ -7,6 +7,11 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 00:06+07 — Drill4 NOT_READY (p90 CI hi +0.25, trust 0.712),
+  drill5 running past deadline, ABBA input package frozen, blind-grader
+  calibration round 1 FAIL (8/12, 9/12; safety PASS), Harbor gate still
+  closed (0 public, NOT_CONFIGURED). Still NOT_SURPASS/NOT_READY,
+  measured saving 0s, no ABBA fired, no platform score.
 - 2026-12-28 05:00+07 — [Overnight final results](trajectory/2026-12-28-overnight-final.md): Overnight final: NOT_SURPASS/NOT_READY, target not met. Latency PR770/774/775 merged CI16/16 blind PASS, saving 0s, drill/ABBA not fired; exact-main green 4a90db1f/3110ce73/7ff16fcb, main 8407e828 pending, PR773 coverage cured but CI cancelled x3 not merged; cohort 10/10, Deep sealed, guard probe leaks 2/13, dogfooding acceptance OPEN (corrects 04:23 CLOSED row); Tripo 27/30 landed missing 3, optimized, eye-gate captured, wired_live=0; benchmarks adapter-v2 tests 8/8, no score, gates GH_TOKEN/vault/Runta/sandbox; platforms unchanged, no verified score anywhere.
 - 2026-12-27 23:37+07 — Latency-bind: PR #764 89c5519c + #774 652d8690 + #770 a388d3ac merged (flag OFF, saving_s=0); exact-main CI 52138521735 in progress; #772 rebased head b295a4db ahead1/behind0, CI 52138937648 pending; latency flags OFF/OFF deadline 2027-01-10; drill not fired: Still NOT_SURPASS/NOT_READY; measured saving 0s; merge != wired_live
 - 2026-12-28 01:40+07 — Latency-bind wiring merged: PR #775 merge `3110ce73` flag OFF saving_s=0, exact-head CI 52148625057 success 16/16, blind PASS; #772 merged `4a90db1f`, #766 merged `3a1bed7c`; exact-main CI 52153745829 pending; axis B drill prep 10/10 tests, preflight 6 blockers, drill not fired: Still NOT_SURPASS/NOT_READY; measured saving 0s; merge != wired_live

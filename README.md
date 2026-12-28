@@ -7,6 +7,13 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 02:19+07 — FULL-audit dry-run 5/5 PASS VERIFIED_PASSED
+  (Helium auditor completed every task, no transport error this run;
+  median 177243ms descriptive only); pre-seed brief overhead
+  93-136ms on valid fresh starts (<=1000ms bar). Calibration round 3
+  still incomplete (Opus seats waiting on quota).
+  Still NOT_SURPASS/NOT_READY, measured saving 0s, no ABBA fired.
+
 - 2026-12-29 01:57+07 — Drill5 estimators landed NOT_READY (p50 +3.83s,
   p90 +33.31s, trust_share 60.2%; load gate declared not clean);
   dry-run both sides 20/20 pass but LiVerse audit OFF_OWNER (FULL-audit

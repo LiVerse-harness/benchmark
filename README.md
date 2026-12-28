@@ -7,6 +7,18 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 05:05+07 — LF-MEM PR #803 merged `5dd50454…` at
+  05:01+07 after exact-head CI run 52373473550 success 16/16
+  (schema-less retry after json_schema HTTP 400; 3 files
+  +440/-6). Sealed LAB drill interrupted, no verdict yet, so
+  no wired_live claim from this merge. Trigger check
+  05:02–05:04+07: PR #797 CI run 52391669895 still pending
+  (11 success, 4 coverage shards pending, 0 failure), not
+  merged, flag OFF; calibration J1/J3 cron 04:55+07 passed
+  with no result yet; G6 acceptance still OPEN awaiting B;
+  Guild flag OFF/OFF. Still NOT_SURPASS/NOT_READY, measured
+  saving 0s, revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 04:44+07 — Latency PR #795 merged `af587eb3…` at
   04:41+07 after exact-head CI run 52368538256 success 16/16;
   flag `LIVERSE_AUDIT_OVERLAP` default OFF, LINE untouched.

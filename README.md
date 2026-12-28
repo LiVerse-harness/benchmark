@@ -7,6 +7,19 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 05:40+07 — Wire slice 2 PR #793 merged
+  `faa95089…` at 05:35+07 after exact-head CI run 52386999731
+  success 16/16 (CAND-3497..3499 compaction gate behind
+  `LIVERSE_COMPACTION_GATE` OFF/OFF, 6 files +257/-4, blind
+  audit PASS-NOTE with 3 enablement blockers binding).
+  Isolated drill OFF 17/17, ON fail-closed exactly as expected
+  while gate facts are not supplied, OFF again 17/17; no live
+  LAB flip and no wired_live claim. Trigger check 05:38–05:39:
+  G6 OPEN, PR #797 CI pending 14/15 and not merged, exact-main
+  CI for 5dd50454 pending 14/15, no G07/G08 decision, Guild
+  and latency flags OFF. Still NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 05:22+07 — LF-MEM PR #803 sealed LAB drill PASS
   at ~05:10+07: hash gate ok, targeted 6/6, functional PASS,
   LAB healthz ok, resume gen1 succeeded, L1 PASS by GEMINI,

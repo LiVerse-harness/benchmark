@@ -7,6 +7,15 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 04:19+07 — PR #800 merged `c26dbeb8…` at 03:50+07 after
+  exact-head CI 16/16; sealed LAB deploy drill PASS (pid 55322,
+  verdict-schema sha256 `bc8045c4…` matching main, healthz ok).
+  DF-CLOSE r2 sealed=1 verified 1/1 stands, G6 acceptance still OPEN.
+  ABBA calibration patch v1 applied to original code; READY-packet
+  checker adversarial layer 4 patched to 50/50, 6 gates still open,
+  15/15 boxes blank. Still NOT_SURPASS/NOT_READY, measured saving 0s,
+  revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 03:06+07 — Dogfooding DF-CLOSE r2 watcher fired on the
   real load gate (load1 7.31/6.61/4.81, 3x45s) and sealed: Gemini
   Helium cross-family audit PASS, VERIFIED_PASSED awaiting auto-merge

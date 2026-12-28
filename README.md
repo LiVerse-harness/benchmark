@@ -7,6 +7,20 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 06:44+07 — Exact-main CI run 52394871780 for
+  `5dd50454…` terminal completed/success 16/16 at 06:27:18+07;
+  drill5 estimator re-check 06:34+07 still fails all three
+  READY gates (p50 +3.83s, p90 +33.31s, trust 60.2%).
+  PR #799 merged 06:41:27+07 (`a79211c0…`, flag OFF),
+  exact-main CI 52410416631 pending. PR #797 CI 52407134966
+  on `22d389f9…` completed/cancelled 06:40:05+07 (3 success,
+  4 failure, 9 cancelled); open/draft, not merged, flag OFF,
+  head `65bd7f69…` CI 52409249858 pending. Guild sealed LAB
+  drill pack local 14/14, flag OFF/OFF, not wired_live.
+  G6 OPEN awaiting B, exact-main CI `faa95089…` still
+  pending, no G07/G08 decision. Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 06:26+07 — PR #797 exact-head CI run 52391669895
   on `ea1279d2…` terminal completed/failure at 06:13:34+07
   (15 success, coverage failure, 16 jobs). PR #797 still

@@ -7,6 +7,17 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 06:59+07 — PR #797 exact-head CI run 52409249858
+  on `65bd7f69…` completed/cancelled 06:49:34+07 (4 success,
+  3 failure, 9 cancelled, 16 jobs); open/draft, not merged,
+  latency flag OFF, head `406bbbd0…` CI 52411128096 pending.
+  Sealed LAB drill for merged #799 (`a79211c0…`) 06:45+07:
+  overlay 6/6, LAB tests 26/26, OFF-ON-OFF PASS, restored
+  flag OFF (LAB only). G6 OPEN awaiting B; exact-main CI
+  `faa95089…`/`a79211c0…` still pending; no G07/G08 decision;
+  Guild/latency flags OFF. Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 06:44+07 — Exact-main CI run 52394871780 for
   `5dd50454…` terminal completed/success 16/16 at 06:27:18+07;
   drill5 estimator re-check 06:34+07 still fails all three

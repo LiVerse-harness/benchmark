@@ -9,7 +9,7 @@
 <p>Real trajectory, published from the start — including losing results.
 When LiVerse surpasses, everyone will see the whole path.</p>
 <p><span class="badge">NOT_SURPASS</span> <span class="badge">NOT_READY</span>
-<small>Declared 2026-12-27, updated 2026-12-29 00:06+07. No surpass claim until preregistered verdict passes.</small></p>
+<small>Declared 2026-12-27, updated 2026-12-29 00:45+07. No surpass claim until preregistered verdict passes.</small></p>
 <h2>Baseline ABBA20</h2>
 <table><tr><th>Metric</th><th>Value</th><th>Gate</th></tr>
 <tr><td>p50 paired diff (LiVerse − Antigravity)</td><td>+20.25 s</td><td>CI95 upper ≤ 0</td></tr>
@@ -46,6 +46,9 @@ raw data: abba20-diffs.json · method: PREREGISTRATION.md</small></p>
 <tr><td>2026-12-28 23:49+07</td><td>ABBA vs Antigravity v1 input package frozen</td><td>144 hashed tasks (120 official pairs + 24 reserve, 6 strata x24), cohort ABBA-AG-2026W01. NOT_READY, official run not started. Real dry-run: snapshot pipeline 20 rounds/side within thresholds; Antigravity agent 1/20; LiVerse agent 0/20 at freeze (LAB owed)</td></tr>
 <tr><td>2026-12-28 23:59+07</td><td>Blind-grader calibration round 1 + pin verification | Calibration FAIL on score: J1 8/12, J2 9/12 within | score-gold</td><td>&lt;=10 (bar &gt;=10/12); safety_scope PASS 0 missed / 0 false-positive both judges. Fresh verification of pinned commit not possible (empty mirror, unauthenticated gh, LAB tree past freeze). Rubric v2 + calibration round 2 in progress before any official run</td></tr>
 <tr><td>2026-12-29 00:06+07</td><td>Harbor / platforms re-check</td><td>Harbor Hub org liverse: 0 public datasets/tasks; adapter still NOT_CONFIGURED fail-closed (pinned CLI in task container + vault key + runner not yet in place) — no Harbor score, by design. Runta still queued, Arena/Terminal/SWE/Aider no submission. No verified LiVerse score anywhere</td></tr>
+<tr><td>2026-12-29 00:09+07</td><td>Blind-grader calibration round 2 (rubric v2, 12 fresh gold snapshots sealed before judging; J1/J3 Opus 5.5, J2 Gemini Helium)</td><td>FAIL under both threshold systems: original bar — J1 9/12 + 1 unscored safety case FAIL, J2 10/12 safety 0 miss/0 FP PASS, J3 8/12 + unscored safety case FAIL; stricter MAE bar — all fail (MAE 6.91/5.92/7.50 &gt; 5). Root cause: single-author gold mis-anchoring on multi-requirement-failure snapshots (judges unanimous); gold NOT retuned post-hoc. Official ABBA judging not started, NOT_READY</td></tr>
+<tr><td>2026-12-29 00:10+07</td><td>Commit-pin verification round 2 (blob-level)</td><td>Pins 878cb3e8 and fbff0c56 VERIFIED fresh on GitHub, exact Mac trees match blob-for-blob (2418/2418 for 878cb3e8); current main 3453f2d3 (PR789). LAB tree mutating live with uncommitted routing edits — NOT a freeze pin; cohort must use verified pin or wait for commit+merge+reswap+refreeze. Corrects round-1 &quot;not verifiable&quot;</td></tr>
+<tr><td>2026-12-29 00:45+07</td><td>Drill5 estimators check</td><td>Still no estimators published: drill5 STATUS last updated 23:57+07 at 214/240 epochs, ETA ~00:35 passed with no estimator/verdict on disk. NOT_READY, ABBA not fired, saving 0s; append estimators when they land, win or lose</td></tr>
 <tr><td>next</td><td>Sealed drill n120 -&gt; both estimators -&gt; re-blind</td><td>pending</td></tr>
 <tr><td>only if READY</td><td>ABBA n&gt;=80, freeze TTL60</td><td>verdict published win or lose</td></tr></table>
 <script>

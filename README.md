@@ -7,6 +7,11 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 00:45+07 — Blind-grader calibration round 2 FAIL under both
+  threshold systems (J1 9/12, J2 10/12, J3 8/12; MAE 6.91/5.92/7.50);
+  commit pins 878cb3e8/fbff0c56 verified blob-for-blob, LAB mutating is
+  not a freeze pin; drill5 estimators still not landed past ETA.
+  Still NOT_SURPASS/NOT_READY, measured saving 0s, no ABBA fired.
 - 2026-12-29 00:06+07 — Drill4 NOT_READY (p90 CI hi +0.25, trust 0.712),
   drill5 running past deadline, ABBA input package frozen, blind-grader
   calibration round 1 FAIL (8/12, 9/12; safety PASS), Harbor gate still

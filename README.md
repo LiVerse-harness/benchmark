@@ -7,6 +7,14 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 03:06+07 — Dogfooding DF-CLOSE r2 watcher fired on the
+  real load gate (load1 7.31/6.61/4.81, 3x45s) and sealed: Gemini
+  Helium cross-family audit PASS, VERIFIED_PASSED awaiting auto-merge
+  grant, mission COMPLETE sealed=1 verified=1/1, cleanup ASSERT_OK.
+  PR #795 fix-head CI still pending (9 success / 6 pending / 0 failure
+  at 03:05:38+07), nothing merged. Still NOT_SURPASS/NOT_READY,
+  measured saving 0s, no ABBA fired.
+
 - 2026-12-29 02:58+07 — Latency PR #795/#797 exact-head CI both
   terminal FAILURE (coverage gates; #795 79.17% < 80% floor,
   test-only fix CI rerunning; #797 14/16), nothing merged, flag OFF.

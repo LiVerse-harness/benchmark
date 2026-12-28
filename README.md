@@ -7,6 +7,13 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 01:57+07 — Drill5 estimators landed NOT_READY (p50 +3.83s,
+  p90 +33.31s, trust_share 60.2%; load gate declared not clean);
+  dry-run both sides 20/20 pass but LiVerse audit OFF_OWNER (FULL-audit
+  Helium transport BLOCKED) so official config FAIL; calibration
+  round 3 interim J2 PASS, Opus seats waiting on quota.
+  Still NOT_SURPASS/NOT_READY, measured saving 0s, no ABBA fired.
+
 - 2026-12-29 00:45+07 — Blind-grader calibration round 2 FAIL under both
   threshold systems (J1 9/12, J2 10/12, J3 8/12; MAE 6.91/5.92/7.50);
   commit pins 878cb3e8/fbff0c56 verified blob-for-blob, LAB mutating is

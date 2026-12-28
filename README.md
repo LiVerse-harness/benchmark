@@ -7,6 +7,13 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 02:58+07 — Latency PR #795/#797 exact-head CI both
+  terminal FAILURE (coverage gates; #795 79.17% < 80% floor,
+  test-only fix CI rerunning; #797 14/16), nothing merged, flag OFF.
+  Dogfooding acceptance still OPEN (watcher not fired, load gate
+  unmet); calibration v3 Opus seats still waiting on quota.
+  Still NOT_SURPASS/NOT_READY, measured saving 0s, no ABBA fired.
+
 - 2026-12-29 02:19+07 — FULL-audit dry-run 5/5 PASS VERIFIED_PASSED
   (Helium auditor completed every task, no transport error this run;
   median 177243ms descriptive only); pre-seed brief overhead

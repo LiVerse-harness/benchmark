@@ -7,6 +7,20 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 04:44+07 — Latency PR #795 merged `af587eb3…` at
+  04:41+07 after exact-head CI run 52368538256 success 16/16;
+  flag `LIVERSE_AUDIT_OVERLAP` default OFF, LINE untouched.
+  PR #797 rebased onto the new main as `ea1279d2…` (6 files,
+  patch identical to the audited diff), exact-head CI run
+  52391669895 pending at 04:43+07, not merged. ABBA READY-packet
+  checker adversarial layers 5 (04:30+07) and 6 (04:42+07)
+  patched fail-closed to 50/50 each, regressions 50/50, real
+  packet still NOT_READY with 6 gates open and 15/15 boxes blank;
+  calibration J1/J3 still scheduled after ~04:52+07 quota reset.
+  No saving claimed from a flag-OFF merge. Still
+  NOT_SURPASS/NOT_READY, measured saving 0s, revenue $0,
+  no ABBA fired, no platform score.
+
 - 2026-12-29 04:24+07 — Guild PR #794 merged `d3d25c2e…` at 04:19+07
   after exact-head CI 16/16 (attempt 2); flag `LIVERSE_GUILD_ARENA`
   OFF/OFF on main, Tripo gate CLOSED 0/30, LINE untouched. Sealed

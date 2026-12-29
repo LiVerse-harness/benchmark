@@ -7,6 +7,24 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:35+07 — PR #796 merged
+  09:25:12+07 commit `9532acbc…` (zero-reread
+  planner, LIVERSE_ZERO_REREAD_PLAN default
+  OFF, 7 files +372/-5); exact-head CI
+  52422838116 head `9da22a3c…`
+  completed/success 09:23:53+07, 16/16 jobs.
+  LiVerse main now `9532acbc…`; exact-main CI
+  52432909490 pending since 09:25:15+07,
+  0 jobs reported at 09:33+07 check.
+  Exact-main CI 52431535115 for `357febc0…`
+  terminal completed/cancelled 09:25:16+07,
+  0 jobs; exact-main CI 52427736818 for
+  `808d7d10…` still pending (14 success,
+  1 pending/15). No G07/G08 decision; flags
+  OFF. Still NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired, no platform
+  score.
+
 - 2026-12-29 09:25+07 — G6 epoch r2 B acceptance
   PASS at 09:19+07 (decision record sha256
   `0e223693…`; sustained gate load1<10,

@@ -7,6 +7,24 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:52+07 — Sealed LAB drills
+  PASS, flags OFF: Guild post-#808 drill
+  09:48+07 overlay exact merged `c6f9af53…`
+  6/6, test 4/4, OFF links=0 /guild 404 →
+  ON (sealed clone only) links=1 /guild 200
+  → OFF 404, SEALED_DRILL_POST808_OK log
+  `4770384c…`; zero-reread #796 drill
+  09:31+07 OFF→ON shadow-plan→OFF 8/8×3,
+  log `da05b342…`. LiVerse main `c6f9af53…`,
+  no merge after #808; exact-main CI
+  52434243587 pending 0 jobs, 52427736818
+  in_progress 14/15, neither terminal.
+  No G07/G08 decision; flags OFF;
+  acceptance/anchors not closed. Still
+  NOT_SURPASS/NOT_READY, saving 0s,
+  revenue $0, no ABBA fired, no platform
+  score.
+
 - 2026-12-29 09:38+07 — PR #808 merged
   09:35:24+07 commit `c6f9af53…` (Guild/Arena
   production UI caller, LIVERSE_GUILD_ARENA

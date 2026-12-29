@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 12:47+07 — PR #815
+  merged 12:43:37+07 after #814,
+  main `d9272a53…` (BYOK deferred
+  DB close on drain timeout +
+  boot-throw teardown, flag OFF,
+  OPEN-1 OPEN, 4 files +584/-109).
+  Exact-head CI 52457240107
+  completed/success 16/16;
+  exact-main CI 52458664606
+  in_progress, not terminal.
+  No G07/G08 decision, no new
+  sealed drill, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 11:41+07 — Exact-main
   CI 52449317930 for `e3091252…`
   completed/success updated

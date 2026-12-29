@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 10:08+07 — PR #807 merged
+  after #809: LiVerse main `89111b39…`
+  merged 10:03:40+07 (gateway CAND-3504
+  crash-after-claim + caller guard,
+  flag OFF); exact-main CI 52434243587
+  for `c6f9af53…` completed/success
+  10:07:46+07, 16/16 jobs; exact-main
+  CI 52437525031 for `94bfe4fb…`
+  completed/cancelled, 0 jobs;
+  exact-main CI 52437951505 for
+  `89111b39…` queued, not terminal.
+  No G07/G08 decision, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired, no
+  platform score.
+
 - 2026-12-29 10:03+07 — PR #809 merged
   after #808: LiVerse main `94bfe4fb…`
   merged 10:00:31+07 (BYOK residual,

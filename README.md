@@ -7,6 +7,18 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 07:20+07 — BYOK sealed LAB drill DRILL_OK
+  07:16:16+07 (OFF BYOK_DISABLED exit 0/no DB, ON synthetic
+  mock health 200/tenant 201/key 201/call 200 secret absent/
+  float 400, OFF again DB sha256 518f62d7… unchanged, flag
+  absent from LAB plist, healthz 200/200; LAB only, OPEN-1
+  OPEN, flag OFF). PR #797 open/draft head `04e1e7dc…` CI
+  52412963087 pending; exact-main CI `faa95089…`/`69698367…`
+  pending; no merge after #792; G6 OPEN awaiting B (4 boxes
+  empty); no G07/G08 decision; Guild/latency/BYOK flags OFF.
+  Still NOT_SURPASS/NOT_READY, saving 0s, revenue $0, no
+  ABBA fired, no platform score.
+
 - 2026-12-29 07:16+07 — PR #792 (BYOK module, default-OFF
   LIVERSE_BYOK flag) merged 07:15:00+07, merge `69698367…`,
   exact-main CI 52415239087 pending; exact-main CI

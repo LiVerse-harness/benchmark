@@ -7,6 +7,18 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 11:41+07 — Exact-main
+  CI 52449317930 for `e3091252…`
+  completed/success updated
+  11:39:25+07, 16/16 jobs; mac-fast,
+  baseline and coverage aggregates
+  success. No merge after #814, no
+  G07/G08 decision, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 11:34+07 — PR #814
   merged 11:31:15+07 after #813
   (BYOK daemon startup wire behind

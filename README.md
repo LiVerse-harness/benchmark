@@ -7,6 +7,20 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 07:37+07 — Exact-main CI run 52400393164
+  for `faa950891ea5af9f345352323c43dcc99ff3b044`
+  completed/failure 07:36:45+07 (11 success, 5 failure/16
+  jobs: mac-fast, coverage-shard (2), baseline-shard (3),
+  baseline, coverage). LiVerse main `d3c12dbe…`, no merge
+  after PR #790; exact-main CI 52417054865 pending
+  (12 pending, 2 in progress/14 jobs reported). PR #797
+  open/draft head `04e1e7dc…` CI 52412963087 in progress
+  (14 success, 1 in progress/15); G6 OPEN awaiting B
+  (4 boxes empty); no G07/G08 decision; no new drill;
+  Guild/latency/BYOK/port-slice flags OFF. Still
+  NOT_SURPASS/NOT_READY, saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 07:31+07 — PR #790 merged 07:28:01+07
   (port-slice queue/mission/sealed L0 behind
   `LIVERSE_PORT_SLICE_L0` default OFF/OFF), merge

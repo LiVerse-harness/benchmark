@@ -7,6 +7,21 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 07:31+07 — PR #790 merged 07:28:01+07
+  (port-slice queue/mission/sealed L0 behind
+  `LIVERSE_PORT_SLICE_L0` default OFF/OFF), merge
+  `d3c12dbee9a77882f3852e75e4e117398de928fc`, LiVerse main
+  now `d3c12dbe…`, exact-main CI 52417054865 pending;
+  exact-main CI 52415239087 for `69698367…`
+  completed/cancelled 07:28:05+07, 0 jobs. PR #797
+  open/draft head `04e1e7dc…` CI 52412963087 pending
+  (14 success, 1 pending/15); exact-main CI `faa95089…`
+  in progress (10 success, 4 failure, 1 in progress/15);
+  G6 OPEN awaiting B (4 boxes empty); no G07/G08 decision;
+  no new drill; Guild/latency/BYOK flags OFF. Still
+  NOT_SURPASS/NOT_READY, saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 07:20+07 — BYOK sealed LAB drill DRILL_OK
   07:16:16+07 (OFF BYOK_DISABLED exit 0/no DB, ON synthetic
   mock health 200/tenant 201/key 201/call 200 secret absent/

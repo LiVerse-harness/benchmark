@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:57+07 — Exact-main CI
+  for `808d7d10…` terminal success 16/16:
+  run 52427736818 completed/success
+  updated 09:54:46+07, coverage aggregate
+  success 09:53:21–09:54:46+07; Guild
+  flag-decision packet `db7371b1…`, boxes
+  blank 4/4, flag OFF/OFF, Tripo CLOSED
+  0/30. LiVerse main `c6f9af53…`, no merge
+  after #808; exact-main CI 52434243587
+  pending (3 success, 10 in_progress,
+  1 pending of 14 jobs), not terminal.
+  No G07/G08 decision, no new drill,
+  flags OFF, acceptance/anchors not
+  closed. Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA fired,
+  no platform score.
+
 - 2026-12-29 09:52+07 — Sealed LAB drills
   PASS, flags OFF: Guild post-#808 drill
   09:48+07 overlay exact merged `c6f9af53…`

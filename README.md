@@ -7,6 +7,18 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 10:54+07 — Exact-main CI
+  52442306795 for `b670350e…`
+  completed/success updated
+  10:52:46+07, 16/16 jobs success;
+  `mac-fast`, baseline and coverage
+  aggregates success. No merge after
+  #811, no G07/G08 decision, no new
+  drill, flags OFF, acceptance/anchors
+  not closed. Still NOT_SURPASS/
+  NOT_READY, saving 0s, revenue $0,
+  no ABBA fired, no platform score.
+
 - 2026-12-29 10:47+07 — Exact-main CI
   52442100203 for `e8253660…`
   completed/failure updated

@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 13:29+07 — PR #816
+  merged 13:24:51+07 after #815,
+  merge `cef79998…`, head
+  `b67031fc…`, 2 files +367/-25
+  (BYOK boot-teardown, flag OFF,
+  OPEN-1 OPEN); exact-head CI
+  52462752114 completed/success
+  16/16 updated 13:23:22+07;
+  exact-main CI 52464138049
+  in_progress, not terminal. No
+  G07/G08 decision, no new sealed
+  drill, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 12:56+07 — Exact-main
   CI 52458664606 for `d9272a53…`
   completed/success updated

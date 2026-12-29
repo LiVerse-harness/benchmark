@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-30 00:14+07 — Drill5 estimators
+  re-computed 23:57+07 29/12:
+  NOT_READY fails 3/3 (p50 +3.83s
+  CI95[-1.96,+12.15], p90 +33.31s
+  CI95[+19.99,+56.75], trust
+  60.2%>18%); paired n18<80
+  descriptive only (OFF_OWNER).
+  Drill look prep 00:13+07: freeze
+  candidate `7cfb9579` exact-main
+  CI 52532567282 success 16/16,
+  taskset FRAME pinned, look NOT
+  fired (treatment/producer/sealed
+  drill/load gate/cohort open).
+  Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 15:49+07 — Latency flags sealed
   LAB drill PASS exact `cef79998`
   14:22+07 (production flag OFF,

@@ -7,6 +7,22 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 11:34+07 — PR #814
+  merged 11:31:15+07 after #813
+  (BYOK daemon startup wire behind
+  exact-on `LIVERSE_BYOK`, flag
+  OFF/OFF, OPEN-1 OPEN), main
+  `e3091252…`; exact-head CI
+  52447620892 completed/success
+  16/16; exact-main CI 52449317930
+  in_progress, not terminal. Sealed
+  LAB drill OFF-ON-OFF DRILL_OK,
+  flag OFF. No G07/G08 decision,
+  flags OFF, acceptance/anchors not
+  closed. Still NOT_SURPASS/
+  NOT_READY, saving 0s, revenue $0,
+  no ABBA fired, no platform score.
+
 - 2026-12-29 11:25+07 — Exact-main
   CI 52446835786 for `e2c17101…`
   completed/failure updated

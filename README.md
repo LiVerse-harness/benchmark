@@ -7,6 +7,26 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 15:49+07 — Latency flags sealed
+  LAB drill PASS exact `cef79998`
+  14:22+07 (production flag OFF,
+  n=120 look not consumed); wire
+  slice3 + terminal-gate sealed
+  drills PASS 14:36+07; Guild draft
+  PR #818 CI 16/16 on stale base,
+  not merged, Tripo 0/30. Resting-
+  anchor draft PR #819 CI 16/16 +
+  blind PASS-NOTE 14:52+07, not
+  merged, anchors/acceptance OPEN;
+  land-pack-v4 + mode-display-v2
+  ready but not pushed; exact-main
+  `fdb45cf9` not green 16/16.
+  Drill5 prereg v6 packet prepared,
+  fire checklist 7/7 still open, not
+  fired. Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 14:16+07 — Port-slice
   L0 sealed LAB drill PASS 8/8 on
   exact main `cef79998…` (flag

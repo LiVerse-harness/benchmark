@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 13:59+07 — Exact-main
+  CI 52464138049 for `cef79998…`
+  (merge PR #816)
+  completed/success 16/16 updated
+  13:33:08+07, closing the
+  in_progress state from 13:27+07;
+  BYOK #816 sealed LAB drill
+  OFF-ON-OFF DRILL_OK, flag
+  OFF/OFF, OPEN-1 OPEN, flip-LAB
+  readiness not flipped. No merge
+  after #816, no G07/G08 decision,
+  flags OFF, acceptance/anchors
+  not closed. Still
+  NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired,
+  no platform score.
+
 - 2026-12-29 13:29+07 — PR #816
   merged 13:24:51+07 after #815,
   merge `cef79998…`, head

@@ -7,6 +7,25 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 08:52+07 — PR #804 merged 08:46:13+07,
+  merge commit `808d7d1077f4726d2eb5f0481bbae893dfaafeb9`
+  (wire compaction context gate facts, flag OFF),
+  exact-head CI 52417242179 head `34410ee7…`
+  completed/success 16/16; LiVerse main `808d7d10…`,
+  exact-main CI 52427736818 pending; exact-main CI
+  52426623790 for `483095f8…` completed/cancelled.
+  BYOK #806 sealed LAB drill DRILL_OK 08:39:06+07
+  (malformed 400, allowlist 400, break-glass replay
+  403, DB `f6cf0ea7…` unchanged, flag OFF, OPEN-1).
+  PR #797 open, not merged, head `f9407b87…`,
+  CI 52421114741 pending (14 success, 1 pending/15);
+  exact-main CI 52417054865 for `d3c12dbe…`
+  in_progress (14 success, 1 in_progress/15 jobs).
+  G6 OPEN awaiting B (4 boxes empty); no G07/G08
+  decision; Guild/latency/BYOK/port-slice
+  flags OFF. Still NOT_SURPASS/NOT_READY, saving 0s,
+  revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 08:41+07 — PR #806 merged 08:37:58+07,
   merge commit `483095f8c62039b73437213b46316adb81a39e31`
   (BYOK hardening, flag OFF, OPEN-1),

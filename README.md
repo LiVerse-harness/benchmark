@@ -7,6 +7,19 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 11:16+07 — PR #813
+  merged 11:11:56+07 after #811
+  (Guild KTX2 loader guard, flag
+  OFF), main `e2c17101…`; exact-head
+  CI 52444905741 completed/success;
+  exact-main CI 52446835786
+  in_progress, not terminal. No
+  G07/G08 decision, no new drill,
+  flags OFF, acceptance/anchors not
+  closed. Still NOT_SURPASS/
+  NOT_READY, saving 0s, revenue $0,
+  no ABBA fired, no platform score.
+
 - 2026-12-29 10:54+07 — Exact-main CI
   52442306795 for `b670350e…`
   completed/success updated

@@ -7,6 +7,25 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:25+07 — G6 epoch r2 B acceptance
+  PASS at 09:19+07 (decision record sha256
+  `0e223693…`; sustained gate load1<10,
+  intervention 0, Helium audit PASS, sealed=1
+  verified=1/1, cleanup ASSERT_OK). Anchors
+  STILL-OPEN 8746<8901 (155 seq unanchored);
+  mission ACTIVE awaiting merge decision;
+  LV-DOG-002 conditional on 6 gates; overall
+  acceptance OPEN (probe13 P1 + issue #801).
+  PR #797 merge `357febc0…` already recorded,
+  not duplicated; exact-main CI 52427736818
+  for `808d7d10…` pending (12 success,
+  2 in_progress, 1 pending/15) and 52431535115
+  for `357febc0…` pending, neither terminal
+  at 09:24+07. No merge after #797; no
+  G07/G08 decision; flags OFF. Still
+  NOT_SURPASS/NOT_READY, saving 0s, revenue
+  $0, no ABBA fired, no platform score.
+
 - 2026-12-29 09:17+07 — PR #797 merged flag OFF
   `357febc01c6b8d6915eba38dd13a0bd6cef87feb`
   at 09:14:49+07, 8 files +826/-21; exact-head

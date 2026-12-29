@@ -7,6 +7,20 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:17+07 — PR #797 merged flag OFF
+  `357febc01c6b8d6915eba38dd13a0bd6cef87feb`
+  at 09:14:49+07, 8 files +826/-21; exact-head
+  CI 52421114741 for `f9407b87…`
+  completed/success 09:13:30+07, 16/16 jobs.
+  LiVerse main now `357febc0…`, exact-main CI
+  52431535115 pending; exact-main CI 52427736818
+  for `808d7d10…` still pending (9 success,
+  3 in_progress, 3 pending/15). G6 OPEN awaiting
+  B (4 boxes empty); no G07/G08 decision; no new
+  drill; Guild/latency/BYOK/port-slice flags OFF.
+  Still NOT_SURPASS/NOT_READY, saving 0s,
+  revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 09:00+07 — Exact-main CI 52417054865
   for `d3c12dbee9a77882f3852e75e4e117398de928fc`
   completed/success 08:55:36+07, 16/16 jobs

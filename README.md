@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 14:16+07 — Port-slice
+  L0 sealed LAB drill PASS 8/8 on
+  exact main `cef79998…` (flag
+  OFF/OFF, manifestHash `5fbfb86a…`);
+  probe13 regen R2 leaks 0/13 but
+  quiet FAIL, G2 still open,
+  acceptance OPEN. PR #817 merged
+  14:12:13+07 `fdb45cf9…` (BYOK
+  shutdown guard, flag OFF, OPEN-1
+  OPEN) after exact-head CI
+  52468692322 success 16/16;
+  exact-main CI 52470719884 pending.
+  No G07/G08 decision, flags OFF.
+  Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 13:59+07 — Exact-main
   CI 52464138049 for `cef79998…`
   (merge PR #816)

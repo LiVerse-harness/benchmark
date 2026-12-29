@@ -7,6 +7,16 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 07:07+07 — PR #797 exact-head CI run 52411128096
+  on `406bbbd0…` completed/cancelled 07:01:04+07 (4 success,
+  3 failure, 9 cancelled, 16 jobs); open/draft, not merged,
+  latency flag OFF, head `04e1e7dc…` CI 52412963087 pending.
+  G6 OPEN awaiting B (4 boxes empty); exact-main CI
+  `faa95089…`/`a79211c0…` still pending; no G07/G08 decision;
+  Guild/latency flags OFF; no new merge after #799. Still
+  NOT_SURPASS/NOT_READY, saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 06:59+07 — PR #797 exact-head CI run 52409249858
   on `65bd7f69…` completed/cancelled 06:49:34+07 (4 success,
   3 failure, 9 cancelled, 16 jobs); open/draft, not merged,

@@ -7,6 +7,24 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:38+07 — PR #808 merged
+  09:35:24+07 commit `c6f9af53…` (Guild/Arena
+  production UI caller, LIVERSE_GUILD_ARENA
+  flag OFF, 3 files +107/-2); exact-head CI
+  52425985408 head `3e2e995c…`
+  completed/success 09:31:23+07, 16/16 jobs.
+  LiVerse main now `c6f9af53…`; exact-main CI
+  52434243587 pending since 09:35:26+07,
+  0 jobs reported at 09:37+07 check.
+  Exact-main CI 52432909490 for `9532acbc…`
+  terminal completed/cancelled 09:35:28+07,
+  0 jobs; exact-main CI 52427736818 for
+  `808d7d10…` still pending (14 success,
+  1 pending/15). No G07/G08 decision; flags
+  OFF. Still NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired, no platform
+  score.
+
 - 2026-12-29 09:35+07 — PR #796 merged
   09:25:12+07 commit `9532acbc…` (zero-reread
   planner, LIVERSE_ZERO_REREAD_PLAN default

@@ -7,6 +7,19 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 10:47+07 — Exact-main CI
+  52442100203 for `e8253660…`
+  completed/failure updated
+  10:43:09+07, 15/16 jobs success;
+  `mac-fast` failed. Exact-main CI
+  52442306795 for `b670350e…`
+  in_progress, not terminal. No merge
+  after #811, no G07/G08 decision,
+  flags OFF, acceptance/anchors not
+  closed. Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 10:38+07 — PR #810 merged
   10:35:06+07 (CAND-3504 guard alias/
   dynamic, flag OFF, main `e8253660…`)

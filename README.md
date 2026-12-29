@@ -7,6 +7,23 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 10:03+07 — PR #809 merged
+  after #808: LiVerse main `94bfe4fb…`
+  merged 10:00:31+07 (BYOK residual,
+  `LIVERSE_BYOK` OFF/OFF, OPEN-1 OPEN);
+  exact-head CI 52427840893 16/16
+  success attempt 2; sealed LAB drill
+  OFF-ON-OFF DRILL_OK. Exact-main CI
+  52437525031 for `94bfe4fb…` pending;
+  52434243587 for `c6f9af53…`
+  in_progress (8 success, 6 in_progress
+  of 14 jobs), neither terminal.
+  No G07/G08 decision, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired, no
+  platform score.
+
 - 2026-12-29 09:57+07 — Exact-main CI
   for `808d7d10…` terminal success 16/16:
   run 52427736818 completed/success

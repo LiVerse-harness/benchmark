@@ -7,6 +7,21 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 09:00+07 — Exact-main CI 52417054865
+  for `d3c12dbee9a77882f3852e75e4e117398de928fc`
+  completed/success 08:55:36+07, 16/16 jobs
+  (PR #790 port-slice, flag OFF/OFF). LiVerse main
+  still `808d7d10…`, no merge after PR #804;
+  exact-main CI 52427736818 for `808d7d10…` pending
+  (3 success, 4 in_progress, 7 pending/14 jobs).
+  PR #797 open, not merged, head `f9407b87…`,
+  CI 52421114741 in_progress (14 success,
+  1 in_progress/15). G6 OPEN awaiting B
+  (4 boxes empty); no G07/G08 decision;
+  Guild/latency/BYOK/port-slice flags OFF.
+  Still NOT_SURPASS/NOT_READY, saving 0s,
+  revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 08:52+07 — PR #804 merged 08:46:13+07,
   merge commit `808d7d1077f4726d2eb5f0481bbae893dfaafeb9`
   (wire compaction context gate facts, flag OFF),

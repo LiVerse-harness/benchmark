@@ -7,6 +7,20 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 08:21+07 — PR #805 merged 08:17:27+07,
+  merge commit `fe13d76eff6eef941a0b648fd10d67df42ef63b5`
+  (CAND-3504 attempted persist/restore, flag OFF),
+  exact-head CI 52415668229 head `2f9fd48a…`
+  completed/success 16/16; LiVerse main `fe13d76e…`,
+  exact-main CI 52423889696 pending. PR #797 open, not
+  merged, head `f9407b87…`, CI 52421114741 pending;
+  exact-main CI 52417054865 for `d3c12dbe…` pending
+  (12 success, 2 in progress, 1 pending/15 jobs).
+  G6 OPEN awaiting B (4 boxes empty); no G07/G08
+  decision; no new drill; Guild/latency/BYOK/port-slice
+  flags OFF. Still NOT_SURPASS/NOT_READY, saving 0s,
+  revenue $0, no ABBA fired, no platform score.
+
 - 2026-12-29 07:56+07 — PR #797 CI run 52412963087
   for head `04e1e7dcd194112fd7a2d4f392f489750d8cafa2`
   completed/success 07:53:42+07 (16 success/16 jobs);

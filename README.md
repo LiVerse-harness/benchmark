@@ -7,6 +7,22 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 10:38+07 — PR #810 merged
+  10:35:06+07 (CAND-3504 guard alias/
+  dynamic, flag OFF, main `e8253660…`)
+  and PR #811 merged 10:36:42+07
+  (BYOK final notes, `LIVERSE_BYOK`
+  OFF/OFF, OPEN-1 OPEN, main
+  `b670350e…`); latency sealed drill
+  next3 OFF-ON-OFF passed, saving 0s.
+  Exact-main CI 52442100203 /
+  52442306795 not terminal. No G07/G08
+  decision, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY, saving
+  0s, revenue $0, no ABBA fired, no
+  platform score.
+
 - 2026-12-29 10:23+07 — Exact-main CI
   52437951505 for `89111b39…`
   completed/success 10:18:37+07,

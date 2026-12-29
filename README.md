@@ -7,6 +7,21 @@ Real benchmark, public from the start, including losing results.
 
 Latest trajectory:
 
+- 2026-12-29 12:56+07 — Exact-main
+  CI 52458664606 for `d9272a53…`
+  completed/success updated
+  12:53:54+07, 16/16 jobs; mac-fast,
+  baseline and coverage aggregates
+  success. BYOK sealed LAB drill
+  OFF-ON-OFF DRILL_OK (drain-timeout
+  leg, plist 43->43), flag OFF,
+  OPEN-1 OPEN. No merge after #815,
+  no G07/G08 decision, flags OFF,
+  acceptance/anchors not closed.
+  Still NOT_SURPASS/NOT_READY,
+  saving 0s, revenue $0, no ABBA
+  fired, no platform score.
+
 - 2026-12-29 12:47+07 — PR #815
   merged 12:43:37+07 after #814,
   main `d9272a53…` (BYOK deferred
